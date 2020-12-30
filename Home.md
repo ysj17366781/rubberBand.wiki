@@ -14,7 +14,8 @@ st=>start
 -----
 `hello world`
 -----
-```flow
+```mermaid
+flowchat
 st=>start:start
 e=>end:end
 op1=>operation:opr
