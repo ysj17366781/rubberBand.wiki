@@ -14,6 +14,7 @@ st=>start
 -----
 `hello world`
 -----
+```flow
 st=>start:start
 e=>end:end
 op1=>operation:opr
@@ -21,3 +22,4 @@ cond=>condition:yes or no
 st->op1->cond
 cond(yes)->e
 cond(no)->op1
+&```
